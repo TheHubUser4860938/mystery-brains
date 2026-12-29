@@ -1,0 +1,4 @@
+# Personal agent data and rendered copies do not belong in the starter.
+*.brain
+*-brain.html
+/kindling/dist/
