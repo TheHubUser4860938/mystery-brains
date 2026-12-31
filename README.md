@@ -1,4 +1,4 @@
-# Kindling
+# Spark
 
 Kindling starts with an empty slate. You choose your agent’s name, what
 you want to work on together, and what it should remember. No sample
